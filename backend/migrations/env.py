@@ -4,7 +4,7 @@ from alembic import context
 from sqlalchemy import engine_from_config, pool
 
 from app.database import Base, settings
-from app.models import Product
+from app.models import Product, Supplier
 
 
 config = context.config
