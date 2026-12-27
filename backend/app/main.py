@@ -3,6 +3,9 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.products import router as products_router
 from app.api.suppliers import router as suppliers_router
+from app.api.warehouses import router as warehouses_router
+
+
 
 
 app = FastAPI(
@@ -29,6 +32,7 @@ app.add_middleware(
 
 app.include_router(products_router)
 app.include_router(suppliers_router)
+app.include_router(warehouses_router)
 
 
 @app.get("/")
